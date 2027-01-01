@@ -26,7 +26,7 @@ local function createHeader(text, x, y, width, height)
     return label
 end
 
-createHeader("2sp00ky4m3 Gui V2.2    F3X", 5, 5, 390, 40)
+createHeader("2sp00ky4m3 Gui V2      F3X", 5, 5, 390, 40)
 createHeader("Settings (Some are merely decorative)", 400, 5, 395, 40)
 
 createHeader("Server Destruction", 5, 50, 190, 30)
