@@ -125,13 +125,13 @@ end)
 
 local AbuserScriptBtn = createButton("AbuserScript", "Abuser Script", 100, 265, 95, 40)
 AbuserScriptBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminAbuser/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":time 18") RequestCommand:InvokeServer(":r6 others") RequestCommand:InvokeServer(":blur others") RequestCommand:InvokeServer(":warp others") RequestCommand:InvokeServer(":uncmdbar2 others") RequestCommand:InvokeServer(":uncmdbar others") RequestCommand:InvokeServer(":speed others 0")
 
 end)
 
 local CreateTeamBtn = createButton("CreateTeam", "Create Team", 5, 310, 90, 40)
 CreateTeamBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminTeam/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":createteam red 2SP00KY WAS HERE") RequestCommand:InvokeServer(":createteam blue HACKED BY 2SP00KY") RequestCommand:InvokeServer(":createteam green 2sp00kerz destroyed") RequestCommand:InvokeServer(":createteam yellow Used 2sp00ky F3X gui") RequestCommand:InvokeServer(":createteam orange T2S WAS HERE") RequestCommand:InvokeServer(":createteam purple T2S ON TOP!")
 
 end)
 
@@ -156,7 +156,7 @@ end)
 
 local OOFstaticBtn = createButton("OOFstatic", "OOFstatic", 300, 130, 95, 40)
 OOFstaticBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic6/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 79248747505392") RequestCommand:InvokeServer(":volume 15") 
 
 end)
 
@@ -168,37 +168,37 @@ end)
 
 local SpookyRemixBtn = createButton("SpookyRemix", "Spooky Remix", 300, 175, 95, 40)
 SpookyRemixBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic1/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 71208882022079") RequestCommand:InvokeServer(":pitch 0.1") RequestCommand:InvokeServer(":volume 15")
 
 end)
 
 local WindsOfFjordsBtn = createButton("WindsOfFjords", "WindsOfFjords", 200, 220, 95, 40)
 WindsOfFjordsBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic3/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 134907499311321") RequestCommand:InvokeServer(":pitch 0.9") RequestCommand:InvokeServer(":volume 15")
 
 end)
 
 local BilmemKiBtn = createButton("BilmemKi", "Bilmem Ki", 300, 220, 95, 40)
 BilmemKiBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic2/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 1844945721") RequestCommand:InvokeServer(":pitch 0.95") RequestCommand:InvokeServer(":volume 15")
 
 end)
 
 local MeMeMeBtn = createButton("MeMeMe", "ME ME ME! short", 200, 265, 95, 40)
 MeMeMeBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic4/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 116270016209656") RequestCommand:InvokeServer(":pitch 0.25") RequestCommand:InvokeServer(":volume 15")
 
 end)
 
 local Theme1x3Btn = createButton("Theme1x3", "1x3x5x6 Theme", 300, 265, 95, 40)
 Theme1x3Btn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMusic5/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":music 94284750410104") RequestCommand:InvokeServer(":pitch 0.235") RequestCommand:InvokeServer(":volume 15")
 
 end)
 
 local GlobalMessageBtn = createButton("GlobalMessage", "Global Message Gui", 200, 310, 95, 40)
 GlobalMessageBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminMessage/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":SH 2sp00ky Was Here") RequestCommand:InvokeServer(":SM T2S On Top!")
 
 end)
 
@@ -256,7 +256,7 @@ end)
 
 local BecomeHorsemanBtn = createButton("BecomeHorseman", "HeadlessHorseman", 320, 390, 70, 55)
 BecomeHorsemanBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminHorseman/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":char me happyboy110111")  RequestCommand:InvokeServer(":name me Headless Horseman")
 
 end)
 
