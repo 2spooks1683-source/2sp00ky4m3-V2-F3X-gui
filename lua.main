@@ -101,7 +101,7 @@ end)
 
 local FogNightBtn = createButton("FogNight", "Fog + Night", 100, 175, 90, 40)
 FogNightBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminFogNight/refs/heads/main/lua.main'))() 
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":time 1") RequestCommand:InvokeServer(":fogcolor red :fog 200") 
 
 end)
 
@@ -113,13 +113,13 @@ end)
 
 local KillAllBtn = createButton("KillAll", "Kill All", 100, 220, 95, 40)
 KillAllBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminKill/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":kill all")
 
 end)
 
 local DiscoletaBtn = createButton("Discoleta", "Discoleta!", 5, 265, 90, 40)
 DiscoletaBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDdisco/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":disco")
 
 end)
 
@@ -162,7 +162,7 @@ end)
 
 local BilloardGuiBtn = createButton("BilloardGui", "BilloardGui", 200, 175, 95, 40)
 BilloardGuiBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDbilloardgui/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":titleo me 2sp00ky")
 
 end)
 
@@ -204,7 +204,7 @@ end)
 
 local ChangeNameBtn = createButton("ChangeName", "Change Name", 300, 310, 95, 40)
 ChangeNameBtn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminName/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":The Lord")
 
 end)
 
@@ -250,7 +250,7 @@ end)
 
 local Noclip2Btn = createButton("Noclip2", "Noclip2", 245, 390, 70, 55)
 Noclip2Btn.MouseButton1Click:Connect(function()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/2spooks1683-source/HDadminNoclip/refs/heads/main/lua.main'))()
+local ReplicatedStorage = game:GetService("ReplicatedStorage") local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent RequestCommand:InvokeServer(":noclip2 me 30")
 
 end)
 
